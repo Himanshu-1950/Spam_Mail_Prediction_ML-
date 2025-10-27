@@ -95,5 +95,17 @@ ML Mini Project | 2025
 
 ---
 
-## ⭐ Show Your Support
-If you like this project, give it a ⭐ on GitHub!
+## ⭐ Screenshot
+# Visualisation
+<img width="995" height="663" alt="Screenshot 2025-10-27 200206" src="https://github.com/user-attachments/assets/ebb9b247-1482-4be0-be11-246d2617c9f0" />
+
+# Accuracy
+<img width="725" height="605" alt="Screenshot 2025-10-27 200556" src="https://github.com/user-attachments/assets/bfd914aa-d70d-45b1-b69a-769331c09053" />
+
+# Spam Mail
+<img width="763" height="798" alt="Screenshot 2025-10-27 200445" src="https://github.com/user-attachments/assets/2d193f75-a0a3-4812-a319-3ca1860aeb9c" />
+
+# Ham Mail
+<img width="772" height="810" alt="Screenshot 2025-10-27 200529" src="https://github.com/user-attachments/assets/2f36d46a-9ea8-4b0a-b3b3-6c7544aa52a3" />
+
+
